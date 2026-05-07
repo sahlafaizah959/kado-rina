@@ -284,7 +284,7 @@ export default function App() {
                           )}>
                             {(() => {
                               const name = card.name.toLowerCase();
-                              if (name.includes('galaxy hari rin lahir')) return "Foto yang di upload Nada di hari kamu lahir. Cantik kayak kamu aww 💞";
+                              if (name.includes('galaxy hari rin lahir')) return "Foto yang di upload NASA di hari kamu lahir. Cantik kayak kamu aww 💞";
                               if (name.includes('faiz melet')) return "Wlek 👅";
                               if (name.includes('koleksi ayang rin')) return "Aku juga mw 🥵";
                               if (name.includes('rin pakboi')) return "Era Rin Tamvan 😎";
